@@ -1,26 +1,26 @@
-# Python Project
+# JavaScript Project
 
 ## Overview
-A blank Python project template ready for development.
+A blank JavaScript project template ready for development.
 
 ## Recent Changes
-- 2025-11-08: Initial project setup with Python 3.11
-- Created basic main.py entry point
+- 2025-11-10: Converted from Python to JavaScript (Node.js 20)
+- Created basic index.js entry point
 
 ## Project Structure
 ```
 .
-├── main.py          # Main entry point
+├── index.js         # Main entry point
 └── replit.md        # Project documentation
 ```
 
 ## Running the Project
-The project runs automatically with the configured workflow that executes `python main.py`.
+The project runs automatically with the configured workflow that executes `node index.js`.
 
 ## User Preferences
 None yet.
 
 ## Project Architecture
-- Language: Python 3.11
+- Language: JavaScript (Node.js 20)
 - Structure: Simple single-file entry point
 - Ready for expansion with custom functionality
