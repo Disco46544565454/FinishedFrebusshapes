@@ -1,0 +1,12 @@
+{
+  "name": "web-template",
+  "version": "1.0.0",
+  "description": "HTML, CSS, and JavaScript template",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
