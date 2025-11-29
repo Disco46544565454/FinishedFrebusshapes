@@ -1,32 +1,27 @@
-# Web Template
+# Node.js Project
 
 ## Overview
-A simple HTML, CSS, and JavaScript website template ready for development.
+A blank Node.js project template ready for development.
 
 ## Recent Changes
-- 2025-11-10: Converted to HTML/CSS/JS web template
-- Created index.html, style.css, script.js
-- Added Express server to serve static files
+- 2025-11-10: Converted to Node.js project
+- Created basic index.js entry point
 
 ## Project Structure
 ```
 .
-├── index.html       # Main HTML page
-├── style.css        # Stylesheet
-├── script.js        # Frontend JavaScript
-├── server.js        # Express server
-├── package.json     # Node.js dependencies
+├── index.js         # Main entry point
+├── package.json     # Node.js configuration
 └── replit.md        # Project documentation
 ```
 
 ## Running the Project
-The project runs automatically with the configured workflow that executes `node server.js`.
-The website is served on port 5000.
+The project runs automatically with the configured workflow that executes `node index.js`.
 
 ## User Preferences
 None yet.
 
 ## Project Architecture
-- Frontend: HTML5, CSS3, Vanilla JavaScript
-- Server: Node.js with Express (for serving static files)
-- Port: 5000
+- Language: Node.js 20
+- Structure: Simple single-file entry point
+- Ready for expansion with custom functionality
