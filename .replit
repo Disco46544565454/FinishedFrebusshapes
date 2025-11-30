@@ -28,6 +28,7 @@ waitForPort = 5000
 
 [nix]
 channel = "stable-25_05"
+packages = ["libuuid", "cairo", "pango", "pkg-config", "pixman", "libpng", "libjpeg", "giflib", "librsvg"]
 
 [[ports]]
 localPort = 3000
@@ -36,6 +37,10 @@ externalPort = 3000
 [[ports]]
 localPort = 5000
 externalPort = 80
+
+[[ports]]
+localPort = 43767
+externalPort = 3001
 
 [userenv]
 
