@@ -40,7 +40,11 @@ app.post("/generate", async (req, res) => {
     res.json({ images: Array.isArray(result) ? result : [result] });
   } catch (err) {
     console.error(err);
-    res.json({ error: "Failed to generate image" });
+    if (err.response && err.response.status === 429) {
+      res.json({ error: "Rate limit reached. Please wait a moment and try again. Add a payment method to your Replicate account for higher limits." });
+    } else {
+      res.json({ error: "Failed to generate image. Please try again." });
+    }
   }
 });
 
