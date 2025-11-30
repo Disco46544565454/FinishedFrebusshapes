@@ -1,90 +1,80 @@
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
   background-color: black;
   color: white;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  padding: 10px 20px;
-  z-index: 10;
-}
-
-header h1 {
-  color: #00f; /* bright blue for "frebu" */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 60px;
+  min-height: 100vh;
   margin: 0;
 }
 
-.container {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end; /* bottom align */
-  align-items: center;
-  padding-bottom: 40px;
+#logo {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: blue;
+  font-weight: bold;
+  font-size: 24px;
 }
 
-.bottom-box {
+#image-container {
+  margin: 20px auto;
+}
+
+#image-container img {
+  display: block;
+  margin: 0 auto 10px auto;
+  border: 2px solid white;
+  max-width: 90%;
+}
+
+#link-container {
+  margin-bottom: 30px;
+}
+
+#link-container a {
+  color: lightblue;
+  text-decoration: underline;
+}
+
+#input-area {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 90%;
-  max-width: 500px;
+  gap: 10px;
 }
 
-textarea {
-  width: 100%;
-  height: 80px;
-  margin-bottom: 10px;
-  background-color: #111;
-  color: white;
-  border: 2px solid lightgrey; /* light grey outline */
+#prompt {
   padding: 10px;
-  border-radius: 5px;
-  font-size: 16px;
-  resize: none;
+  border: 1px solid lightgrey;
+  width: 300px;
+  background-color: black;
+  color: white;
+  border-radius: 4px;
 }
 
-textarea::placeholder {
-  color: lightgrey;
-  font-style: italic;
-}
-
-button {
-  width: 100%;
-  padding: 12px;
-  background-color: #00f;
+#generate {
+  padding: 10px 30px;
+  background-color: blue;
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: 4px;
   cursor: pointer;
-  font-size: 16px;
-  margin-bottom: 5px;
 }
 
-button:hover {
-  background-color: #0077cc;
+#generate:hover {
+  background-color: #0000cc;
 }
 
-#result {
-  margin-bottom: 20px;
-  width: 90%;
-  max-width: 500px;
-}
-
-#result img {
-  width: 100%;
-  border-radius: 5px;
-}
-
-#image-link {
-  color: #0af;
-  text-decoration: underline;
-  margin-top: 5px;
+#error {
+  color: red;
+  margin-top: 10px;
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
 }

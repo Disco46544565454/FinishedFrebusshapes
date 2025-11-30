@@ -2,24 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Frebu Image Generator</title>
+  <title>Frebu</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>frebu</h1>
-  </header>
-
-  <div class="container">
-    <div id="result"></div>
-    <div class="bottom-box">
-      <textarea id="prompt" placeholder="Example: A cinematic, late 90s indie film style portrait of a young woman"></textarea>
-      <button id="generate">Generate</button>
-      <a id="image-link" href="#" target="_blank" style="display:none;">View Image</a>
-    </div>
+  <div id="logo">frebu</div>
+  
+  <div id="image-container"></div>
+  <div id="link-container"></div>
+  
+  <div id="input-area">
+    <input type="text" id="prompt" placeholder="Example: A cute cat riding a skateboard">
+    <button id="generate">Generate</button>
   </div>
-
+  
+  <div id="error"></div>
+  
   <script src="script.js"></script>
 </body>
 </html>
