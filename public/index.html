@@ -3,21 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <title>Frebu</title>
-  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="logo">frebu</div>
   
   <div id="image-container"></div>
+  
+  <input type="text" id="prompt" placeholder="Example: A cute cat riding a skateboard">
+  <button id="generate">Generate</button>
+  
   <div id="link-container"></div>
-  
-  <div id="input-area">
-    <input type="text" id="prompt" placeholder="Example: A cute cat riding a skateboard">
-    <button id="generate">Generate</button>
-  </div>
-  
-  <div id="error"></div>
+  <div id="error" style="color:red;margin-top:10px;"></div>
   
   <script src="script.js"></script>
 </body>

@@ -4,6 +4,30 @@ const imageContainer = document.getElementById("image-container");
 const linkContainer = document.getElementById("link-container");
 const errorMessage = document.getElementById("error");
 
+// Replace localhost URL with your Replit backend URL
+const backendURL = "https://your-replit-username.repl.co/generate";
+
+async function generateImage(prompt) {
+  const response = await fetch(backendURL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ prompt })
+  });
+  const data = await response.json();
+
+  if (data.error) {
+    console.log("Error:", data.error);
+    return;
+  }
+
+  // Assuming your backend returns { images: ["url1", "url2"] }
+  const imageURL = data.images[0];
+  document.getElementById("image").src = imageURL;
+  document.getElementById("link").href = imageURL;
+  document.getElementById("link").innerText = imageURL;
+}
+
+
 generateBtn.addEventListener("click", async () => {
   const prompt = promptInput.value.trim();
   if (!prompt) return;
