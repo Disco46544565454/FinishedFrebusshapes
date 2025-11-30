@@ -33,6 +33,8 @@ channel = "stable-25_05"
 localPort = 5000
 externalPort = 80
 
-[[ports]]
-localPort = 37723
-externalPort = 3000
+[userenv]
+
+[userenv.development]
+PORT = "5000"
+NODE_ENV = "development"
